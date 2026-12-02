@@ -162,7 +162,7 @@
   <div class="page-shell">
     <main class="content-card">
       <article class="doc-content" id="doc-content">
-        {{ content }}
+        {{ content | replace: 'href="README.md"', 'href="./"' | replace: 'href="README_EN.md"', 'href="README_EN.html"' | replace: 'href="README_ZH.md"', 'href="README_ZH.html"' | replace: 'href="HEALTH.md"', 'href="HEALTH.html"' | replace: 'href="LICENSE"', 'href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026/blob/main/LICENSE"' }}
       </article>
     </main>
 

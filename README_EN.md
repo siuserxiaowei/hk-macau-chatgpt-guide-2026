@@ -1,8 +1,8 @@
 <div align="center">
 
-# 2026 Hong Kong Expat & Startup Guide: ChatGPT Plus / Pro & Gemini Pro / Ultra
+<h1>2026 Hong Kong Expat &amp; Startup Guide: ChatGPT Plus / Pro &amp; Gemini Pro / Ultra</h1>
 
-**Practical open-source playbook for Hong Kong expats, international founders, developers, and HK Limited startups navigating bank card declines, AI region blocks, and Profits Tax expense documentation**
+<p><strong>Practical open-source playbook for Hong Kong expats, international founders, developers, and HK Limited startups navigating bank card declines, AI region blocks, and Profits Tax expense documentation</strong></p>
 
 <p>
   <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--02-10b981?style=flat-square" alt="Updated 2026-12-02"></a>

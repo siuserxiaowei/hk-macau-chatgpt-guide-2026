@@ -1,8 +1,8 @@
 <div align="center">
 
-# 2026 大湾区跨境团队（深圳／广州 ↔ 香港／澳门）ChatGPT & Gemini 统一采购与开票指南
+<h1>2026 大湾区跨境团队（深圳／广州 ↔ 香港／澳门）ChatGPT &amp; Gemini 统一采购与开票指南</h1>
 
-**专为深港、广澳两地研发中心、跨境出海团队与港企内地分公司整理：统一采购 ChatGPT Plus / Pro（5x / 20x）与 Gemini Pro / Ultra、规避拼车泄密、合规开具中国内地数电普票／6% 增值税专票**
+<p><strong>专为深港、广澳两地研发中心、跨境出海团队与港企内地分公司整理：统一采购 ChatGPT Plus / Pro（5x / 20x）与 Gemini Pro / Ultra、规避拼车泄密、合规开具中国内地数电普票／6% 增值税专票</strong></p>
 
 <p>
   <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--02-10b981?style=flat-square" alt="Updated 2026-12-02"></a>

@@ -1,10 +1,10 @@
 <div align="center">
 
-# 2026 港澳台 ChatGPT Plus / Pro & Gemini Pro / Ultra 訂閱與企業採購實戰手冊
+<h1>2026 港澳台 ChatGPT Plus / Pro &amp; Gemini Pro / Ultra 訂閱與企業採購實戰手冊</h1>
 
-**香港 · 澳門 · 台灣個人用戶、開發者、Startup 與大灣區跨境團隊的開源核對指南**
+<p><strong>香港 · 澳門 · 台灣個人用戶、開發者、Startup 與大灣區跨境團隊的開源核對指南</strong></p>
 
-覆蓋 HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查 · LIHKG 連登與 PTT／Dcard 實測對比 · FPS／PayMe／AlipayHK／MPay／台灣 5% 營業稅邊界 · Gemini Pro & Google AI Ultra（5x／20x）· 港澳核數憑證與大灣區內地 6% 增值稅專票對接
+<p>覆蓋 HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查 · LIHKG 連登與 PTT／Dcard 實測對比 · FPS／PayMe／AlipayHK／MPay／台灣 5% 營業稅邊界 · Gemini Pro &amp; Google AI Ultra（5x／20x）· 港澳核數憑證與大灣區內地 6% 增值稅專票對接</p>
 
 <p>
   <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--02-10b981?style=flat-square" alt="Updated 2026-12-02"></a>
