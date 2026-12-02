@@ -1,4 +1,29 @@
-theme: jekyll-theme-minimal
-title: 2026 香港及澳門 ChatGPT 訂閱與公司採購手冊
-description: 香港與澳門 ChatGPT Plus / Pro (5x/20x) 信用卡拒付排查、港幣比價、免費環境自檢與大灣區企業開票對接指南
+title: 2026 港澳台 ChatGPT Plus / Pro & Gemini Pro / Ultra 訂閱與企業採購實戰手冊
+description: 2026 香港、澳門、台灣與大灣區 ChatGPT Plus / Pro (5x/20x) 及 Gemini Pro / Google AI Ultra 信用卡拒付排查、LIHKG/PTT 實測對比、台灣 5% 營業稅與企業報帳、免費環境自檢及中國內地 6% 增值稅專票開票指南。
 lang: zh-Hant
+url: "https://siuserxiaowei.github.io"
+baseurl: "/hk-macau-chatgpt-guide-2026"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: true
+
+readme_index:
+  enabled: true
+  remove_originals: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

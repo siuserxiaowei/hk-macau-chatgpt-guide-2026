@@ -1,0 +1,85 @@
+name: Weekly Endpoint Health Verification
+
+on:
+  schedule:
+    - cron: '30 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify live endpoints and generate HEALTH.md
+        id: check
+        run: |
+          set -euo pipefail
+          NOW_UTC=$(date -u +"%Y-%m-%d %H:%M UTC")
+          FAILED=0
+
+          declare -a URLS=(
+            "https://payforgpt.com/zh-hant|港澳台繁體總入口"
+            "https://payforgpt.com/en|Hong Kong English Portal"
+            "https://payforgpt.com/zh-hant/price|即時港幣／台幣價格頁"
+            "https://payforgpt.com/tools/subscription-cost-calculator|訂閱總成本與渠道損耗計算器"
+            "https://payforgpt.com/tools/cross-border-tax-compare|跨境無票 vs 6% 專票稅負計算器"
+            "https://payforgpt.com/tools/env-check?lang=zh-hant|6 維網絡與環境純本地自檢"
+            "https://payforgpt.com/tools/jiangzhi-check?lang=zh-hant|ChatGPT 降智與 PoW 難度檢測"
+            "https://payforgpt.com/gemini-pro|Gemini Pro 專頁"
+            "https://payforgpt.com/en/hong-kong-startup-finance-team-ai-expense-profits-tax-guide|HK Startup Finance & Profits Tax Guide"
+          )
+
+          {
+            echo "# Weekly Endpoint Health Check (\`HEALTH.md\`)"
+            echo ""
+            echo "> Automated weekly verification of core Hong Kong / Macau / Taiwan portals, English guides, live pricing pages, and free diagnostic tools referenced in this repository."
+            echo ""
+            echo "- **Last Verified (UTC)**: \`${NOW_UTC}\`"
+            echo "- **Workflow**: [\`.github/workflows/weekly-verify.yml\`](.github/workflows/weekly-verify.yml) (Runs every Monday 02:30 UTC + manual \`workflow_dispatch\`)"
+            echo ""
+            echo "| Target URL | Purpose | HTTP Status | Result |"
+            echo "|---|---|---:|---|"
+
+            for entry in "${URLS[@]}"; do
+              url="${entry%%|*}"
+              label="${entry#*|}"
+              code=$(curl -sS -o /dev/null -w "%{http_code}" -L --max-time 20 -A "Mozilla/5.0 (compatible; HK-MO-TW-Guide-HealthBot/1.0)" "$url" || echo "000")
+              if [ "$code" = "200" ]; then
+                status="✅ OK"
+              else
+                status="⚠️ Check Required"
+                FAILED=$((FAILED + 1))
+              fi
+              echo "| \`${url}\` | ${label} | \`${code}\` | ${status} |"
+            done
+
+            echo ""
+            echo "---"
+            echo ""
+            echo "> Note: Legacy tool path \`https://payforgpt.com/tools/hk-macau-chatgpt-price-checker\` returned \`410 Gone\` during the 2026-12-02 audit and has been replaced with the live \`https://payforgpt.com/zh-hant/price\` and \`https://payforgpt.com/tools/subscription-cost-calculator\` endpoints."
+          } > HEALTH.md
+
+          echo "failed=${FAILED}" >> "$GITHUB_OUTPUT"
+
+      - name: Commit updated HEALTH.md if changed
+        run: |
+          if ! git diff --quiet HEALTH.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add HEALTH.md
+            git commit -m "chore(health): weekly endpoint verification update"
+            git push
+          else
+            echo "No changes to HEALTH.md"
+          fi
+
+      - name: Fail job if any core endpoint did not return 200
+        if: steps.check.outputs.failed != '0'
+        run: |
+          echo "One or more endpoints did not return HTTP 200. See updated HEALTH.md for details."
+          exit 1

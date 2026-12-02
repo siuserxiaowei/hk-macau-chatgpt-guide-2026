@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="{% if page.name == 'README_EN.md' %}en{% elsif page.name == 'README_ZH.md' %}zh-Hans{% else %}zh-Hant{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% assign page_title = site.title %}
+  {% assign page_desc = site.description %}
+  {% if page.name == 'README_EN.md' %}
+    {% assign page_title = '2026 Hong Kong Expat & Startup Guide: ChatGPT Plus / Pro & Gemini Pro / Ultra' %}
+    {% assign page_desc = 'Practical 2026 Hong Kong guide for expats and HK Limited startups: fixing HSBC/SC/Citi/ZA/Mox card declines on OpenAI & Google AI, HK Profits Tax expense audit trail, and Greater Bay Area VAT invoicing.' %}
+  {% elsif page.name == 'README_ZH.md' %}
+    {% assign page_title = '2026 大湾区跨境团队 ChatGPT & Gemini 统一采购与 6% 专票开票指南' %}
+    {% assign page_desc = '专为深圳、广州与香港、澳门两地研发及出海团队整理的 ChatGPT Plus / Pro (5x/20x) 与 Gemini Pro / Ultra 统一采购、防拼车泄密与中国内地 6% 增值税专票报销指南。' %}
+  {% elsif page.name == 'HEALTH.md' %}
+    {% assign page_title = 'Weekly Link Health Verification — 2026 HK/MO/TW AI Subscription Guide' %}
+    {% assign page_desc = 'Automated weekly HTTP status verification report for PayForGPT HK/MO/TW portals, pricing pages, and free diagnostic tools.' %}
+  {% endif %}
+  {% assign og_image = 'https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/assets/05-hmt-hk-macau-card-4paths-flowchart.png' %}
+  {% assign canonical_url = page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url %}
+
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <link rel="alternate" hreflang="zh-Hant" href="{{ site.url }}{{ site.baseurl }}/">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}/README_EN.html">
+  <link rel="alternate" hreflang="zh-Hans" href="{{ site.url }}{{ site.baseurl }}/README_ZH.html">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="2026 港澳台 AI 訂閱與企業採購實戰手冊">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_desc }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:image" content="{{ og_image }}">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:locale" content="zh_HK">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="en_HK">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page_title }}">
+  <meta name="twitter:description" content="{{ page_desc }}">
+  <meta name="twitter:image" content="{{ og_image }}">
+
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261202">
+
+  <!-- Schema.org JSON-LD: TechArticle + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": {{ page_title | jsonify }},
+        "description": {{ page_desc | jsonify }},
+        "image": "{{ og_image }}",
+        "datePublished": "2026-11-28",
+        "dateModified": "2026-12-02",
+        "inLanguage": ["zh-Hant", "en", "zh-Hans"],
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "{{ canonical_url }}"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "PayForGPT Open Source Guides",
+          "url": "https://payforgpt.com/zh-hant"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PayForGPT Open Source Guides",
+          "url": "https://payforgpt.com/zh-hant"
+        },
+        "about": [
+          "ChatGPT Plus Hong Kong",
+          "ChatGPT Pro 5x 20x Macau",
+          "Gemini Pro Google AI Ultra",
+          "Taiwan 5% Business Tax AI Subscription",
+          "Greater Bay Area Enterprise VAT Invoice"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "為什麼香港 HSBC、中銀香港、恒生、ZA Bank、Mox 或澳門信用卡在 OpenAI 付款會被拒？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "主因通常是發卡行 BIN 屬於 OpenAI 非支援地區名單，加上出口節點 IP 或瀏覽器風控觸發拒付。建議先透過免費純本地環境自檢工具排查網絡與 PoW 難度，再從海外實體卡、美區 Apple 禮品卡或合規本人獨立帳號升級中擇優處理，切勿使用低價拼車共享號。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "香港或澳門用戶可以用 FPS 轉數快、PayMe、AlipayHK、MPay 或微信支付付款嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PayForGPT 為獨立第三方訂閱協助服務，統一以人民幣結算，目前僅支援中國內地支付寶與對公或人工銀行轉賬；暫不支援自動直付 FPS 轉數快、PayMe、AlipayHK、MPay、LINE Pay、微信在線支付，且 USDT 已停用。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "台灣企業或個人訂閱 ChatGPT Plus 的 5% 營業稅與發票報帳邊界是什麼？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "台灣本地信用卡若能直接刷過 OpenAI 官網建議永遠優先直刷（實際帳單為 US$20 加 5% 跨境電商營業稅與銀行 1.5% 海外手續費）。需留意中國內地電子增值稅發票不等同台灣統一發票，公司入帳與扣繳稅處理應先與台灣執業會計師確認。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "香港公司與大灣區深圳／廣州內地分公司如何採購 ChatGPT 20x 並合規開票？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "若設有中國內地分公司，建議由內地主體對公採購：1–4 套按實價 0 加點開具數電普票，ChatGPT 20x 滿 5 套起 ¥1,520/套含中國內地 6% 增值稅專票並提供當天蓋章合同；純港澳有限公司則保留站內訂單商業明細與銀行水單，由香港執業會計師確認利得稅入帳。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">HK · MO · TW AI Guide <span class="brand-year">2026</span></span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="{{ '/' | relative_url }}" class="nav-link{% if page.name == 'README.md' or page.url == '/' %} is-active{% endif %}">繁體 (HK/MO/TW)</a>
+        <a href="{{ '/README_EN.html' | relative_url }}" class="nav-link{% if page.name == 'README_EN.md' %} is-active{% endif %}">English (HK)</a>
+        <a href="{{ '/README_ZH.html' | relative_url }}" class="nav-link{% if page.name == 'README_ZH.md' %} is-active{% endif %}">简体 (大湾区)</a>
+        <a href="{{ '/HEALTH.html' | relative_url }}" class="nav-link{% if page.name == 'HEALTH.md' %} is-active{% endif %}">Health</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="https://payforgpt.com/zh-hant/price" target="_blank" rel="noopener">即時港幣/台幣價</a>
+        <a class="btn btn-primary" href="https://payforgpt.com/zh-hant" target="_blank" rel="noopener">港澳台入口 ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="top-strip">
+    <div class="top-strip-inner">
+      <span>免費自檢工具（零上傳）：</span>
+      <a href="https://payforgpt.com/tools/env-check?lang=zh-hant" target="_blank" rel="noopener">6 維網絡環境自檢</a>
+      <span class="sep">·</span>
+      <a href="https://payforgpt.com/tools/jiangzhi-check?lang=zh-hant" target="_blank" rel="noopener">ChatGPT 降智 / PoW 檢測</a>
+      <span class="sep">·</span>
+      <a href="https://payforgpt.com/tools/subscription-cost-calculator" target="_blank" rel="noopener">訂閱成本計算器</a>
+      <span class="sep">·</span>
+      <a href="https://payforgpt.com/tools/cross-border-tax-compare" target="_blank" rel="noopener">跨境無票 vs 6% 專票試算</a>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <main class="content-card">
+      <article class="doc-content" id="doc-content">
+        {{ content }}
+      </article>
+    </main>
+
+    <aside class="sidebar" aria-label="Table of Contents and Quick Links">
+      <div class="sidebar-sticky">
+        <div class="side-card">
+          <div class="side-title">本頁目錄 · On This Page</div>
+          <nav id="toc-nav" class="toc-nav">
+            <a href="#doc-content" class="toc-link">返回頂部 Top</a>
+          </nav>
+        </div>
+
+        <div class="side-card side-cta">
+          <div class="side-title">實時入口與免費計算器</div>
+          <ul class="quick-links">
+            <li><a href="https://payforgpt.com/zh-hant" target="_blank" rel="noopener">🇭🇰 港澳台繁體專區 ↗</a></li>
+            <li><a href="https://payforgpt.com/en" target="_blank" rel="noopener">🇬🇧 English HK Portal ↗</a></li>
+            <li><a href="https://payforgpt.com/zh-hant/price" target="_blank" rel="noopener">💱 即時港幣／台幣價格頁 ↗</a></li>
+            <li><a href="https://payforgpt.com/gemini-pro" target="_blank" rel="noopener">✨ Gemini Pro / Ultra 專頁 ↗</a></li>
+            <li><a href="https://payforgpt.com/tools/subscription-cost-calculator" target="_blank" rel="noopener">🧮 訂閱總成本計算器 ↗</a></li>
+            <li><a href="https://payforgpt.com/tools/cross-border-tax-compare" target="_blank" rel="noopener">📊 跨境無票 vs 6% 專票試算 ↗</a></li>
+          </ul>
+          <a class="side-repo-btn" href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026" target="_blank" rel="noopener">View on GitHub ★</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <strong>2026 港澳台 ChatGPT &amp; Gemini 實戰手冊</strong>
+        <p>獨立開源參考文檔，與 OpenAI、Google 及 Anthropic 無隸屬關係。所有價格、庫存與退款細則一律以實時頁面為準；跨境稅務與核數請諮詢當地執業會計師。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/" target="_blank" rel="noopener">企業報銷模板庫</a>
+        <a href="https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/" target="_blank" rel="noopener">6% 專票開票指南</a>
+        <a href="https://payforgpt.com/refund" target="_blank" rel="noopener">售後與退款條款</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var article = document.getElementById('doc-content');
+      if (!article) return;
+
+      // Wrap tables for clean responsive horizontal scrolling
+      var tables = article.querySelectorAll('table');
+      tables.forEach(function (tbl) {
+        if (tbl.parentElement && tbl.parentElement.classList.contains('table-wrap')) return;
+        var wrap = document.createElement('div');
+        wrap.className = 'table-wrap';
+        tbl.parentNode.insertBefore(wrap, tbl);
+        wrap.appendChild(tbl);
+      });
+
+      // Build clean Table of Contents from h2 headings
+      var tocNav = document.getElementById('toc-nav');
+      var headings = article.querySelectorAll('h2');
+      if (tocNav && headings.length > 0) {
+        tocNav.innerHTML = '';
+        headings.forEach(function (h, idx) {
+          if (!h.id) h.id = 'section-' + (idx + 1);
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.className = 'toc-link';
+          a.textContent = h.textContent.replace(/^\s+|\s+$/g, '');
+          tocNav.appendChild(a);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
