@@ -90,3 +90,10 @@
 ---
 
 > **免責聲明**：本倉庫為獨立整理之公開參考手冊，與 OpenAI、Anthropic 及 Google 無任何隸屬關係。所有價格、庫存與售後條款一律以相關平台實時頁面為準；跨境稅務與核數處理請諮詢貴司執業會計師。
+
+---
+
+## 關聯開源專案（大灣區港企／內地分公司開票與報銷模板）
+
+- **ChatGPT 企業報銷 OA 附言、會計分錄、三方比價開源模板庫 + Python 稅負試算腳本**：[siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)（[網頁版](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/)）
+- **中國內地企業對公採購與 6% 增值稅專票全量指南**：[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)（[網頁版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/)）
