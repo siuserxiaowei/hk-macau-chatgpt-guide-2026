@@ -172,6 +172,7 @@
 |---|---|---|
 | **[siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)** | ChatGPT 企業報銷 OA 附言、會計分錄、三方比價開源模板庫 + Python 稅負試算腳本 | [GitHub Pages](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
 | **[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 中國內地企業對公採購、數電發票驗真與 6% 增值稅專票全量指南 | [GitHub Pages](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
+| **[siuserxiaowei/chatgpt-env-pow-doctor](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor)** | 零依賴 Node.js / Python CLI + Agent Skill：檢測 ChatGPT / Codex / Gemini 降智 PoW、IP/ASN 風險與港澳出口節點延遲 | [GitHub 倉庫](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor) |
 | **[siuserxiaowei/payforgpt-env-pow-checker](https://github.com/siuserxiaowei/payforgpt-env-pow-checker)** | 純本地零上傳 Chrome 輕量擴充功能（6 維環境與 ChatGPT PoW 難度自檢） | [GitHub Repo](https://github.com/siuserxiaowei/payforgpt-env-pow-checker) |
 
 ---
