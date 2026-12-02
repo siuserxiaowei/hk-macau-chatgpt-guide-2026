@@ -2,8 +2,10 @@
 
 > 專為**香港、澳門、台灣個人用戶、開發者、Startup 及大灣區兩地團隊**整理的 2026 最新開源核對手冊：完整覆蓋 **HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查**、**LIHKG 連登與 PTT／Dcard 實測對比**、**Carousell／淘寶防伏核對**、**FPS／PayMe／AlipayHK／MPay／5% 營業稅邊界**、**Gemini Pro 與 Google AI Ultra（5x／20x）最新訂閱方案**，以及**香港／澳門公司報銷單據與大灣區內地分公司增值稅發票對接**。
 
-[![Updated](https://img.shields.io/badge/Updated-2026--11--29-emerald.svg)](#)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--02-emerald.svg)](#)
 [![Region](https://img.shields.io/badge/Region-HK%20%7C%20MO%20%7C%20TW%20%7C%20EN-047857.svg)](#)
+
+> 最後更新：`2026-12-02`
 
 ---
 
@@ -12,17 +14,22 @@
 | 地區 / 身份 | 最核心痛點 | 2026 最新專題直達 |
 |---|---|---|
 | **香港信用卡被拒** | HSBC／中銀香港／恒生／渣打／ZA Bank／Mox 刷 OpenAI 唔得 | [香港信用卡唔得（HSBC／中銀／恒生／ZA Bank／Mox）實測排查](https://payforgpt.com/zh-hant/region/hong-kong-bank-cards-chatgpt-plus-declined) |
+| **香港全銀行卡＋PayPal 實測（12 月新增）** | 恒生／渣打 Smart Card／Citi HK／WeLab／Livi／Ant Bank／Tap & Go／PayPal HK 拒付對照 | [2026 香港全銀行卡與 PayPal HK 訂 ChatGPT Plus & Gemini 實測對照表](https://payforgpt.com/zh-hant/region/hong-kong-all-bank-cards-paypal-chatgpt-test-matrix) |
 | **香港方案比較（LIHKG）** | 連登熱議美區 Apple Gift Card、海外卡、API／Poe 與單次開通邊種穩 | [LIHKG 連登熱議：2026 香港訂閱 ChatGPT Plus／Pro 4 種方案實測](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-plus-lihkg-comparison) |
 | **香港代充防伏** | Carousell 旋轉拍賣 vs 淘寶 vs 專業平台邊間好、如何避開拼車與黑卡 | [Carousell vs 淘寶 vs 專業平台：香港 ChatGPT 代充邊間好與防伏指南](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-daichong-carousell-taobao-compare) |
 | **香港本地錢包疑問** | 可唔可以用 FPS 轉數快、PayMe、AlipayHK、WeChat Pay HK 付款 | [香港可以用 FPS／PayMe／AlipayHK 付 ChatGPT 嗎？（支付邊界與港幣實算）](https://payforgpt.com/zh-hant/region/hong-kong-fps-payme-alipayhk-chatgpt-payment) |
 | **香港 Gemini Pro／Ultra** | Google AI 地區限制、Gemini Pro 月卡與 Ultra 5x／20x 原號／成品號方案 | [香港 Gemini Pro 與 Google AI Ultra（5x／20x）地區限制與 2026 訂閱方案](https://payforgpt.com/zh-hant/region/hong-kong-gemini-pro-ultra-subscription-guide) |
+| **港澳 Gemini 4 Neon／Antigravity（12 月新增）** | 香港・澳門 Gemini 4 Neon、Google AI Ultra 與 Antigravity 地區限制排解及訂閱實測 | [2026 香港・澳門 Gemini 4 Neon、Google AI Ultra 與 Antigravity 地區限制排解及訂閱實測指南](https://payforgpt.com/zh-hant/region/hong-kong-macau-gemini-4-neon-antigravity-region-guide) |
+| **香港 Ultra 港幣額度陷阱（12 月新增）** | 香港訂閱 Google AI Ultra 港幣扣款為何 Antigravity 只有 Starter 額度？pay.google.com 地區排查 | [香港訂閱 Google AI Ultra 港幣扣款 Antigravity Starter 額度排查與實測](https://payforgpt.com/zh-hant/region/hong-kong-google-ai-ultra-hkd-antigravity-quota-guide) |
 | **香港 Claude Code** | Anthropic 地區封鎖、香港卡拒付原因與香港開發者務實替代路徑 | [香港 Claude Code 怎麼付費？2026 訂閱限制、卡被拒排查與替代方案](https://payforgpt.com/zh-hant/region/hong-kong-claude-code-payment-solutions) |
+| **香港八大高校與中小企報銷（12 月新增）** | HKU／CUHK／HKUST／PolyU／CityU 科研經費與港澳中小企 AI 採購核數憑證及報銷實務 | [香港八大高校與港澳中小企 AI 訂閱採購、核數憑證與報銷實務指南（2026）](https://payforgpt.com/zh-hant/region/hong-kong-universities-sme-ai-procurement-audit-receipt-guide) |
 | **澳門用戶（MPay／澳門卡）** | 澳門中銀／大豐／工銀澳門卡拒付、MPay 能否付官網與 MOP 參考換算 | [澳門 ChatGPT Plus／Pro 信用卡拒付與 MPay（澳門通）實測指南](https://payforgpt.com/zh-hant/region/macau-chatgpt-mpay-card-declined-guide) |
 | **台灣刷卡失敗（PTT／Dcard）** | 玉山／國泰世華／中信／台新／LINE Bank 刷不過排查與替代方案 | [PTT／Dcard 台灣信用卡刷不過 ChatGPT Plus 排查與 2026 解法](https://payforgpt.com/zh-hant/region/taiwan-credit-card-chatgpt-declined-ptt-dcard) |
 | **台灣 5% 營業稅實算** | 官網 US$20＋5% 營業稅＋1.5% 海外手續費 vs App Store vs 單次訂閱 | [台灣訂閱 ChatGPT Plus 5% 營業稅＋1.5% 海外手續費 vs 單次訂閱實算](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-5-percent-tax-foreign-fee-compare) |
 | **台灣公司統編報帳** | OpenAI 英文 Invoice 能否交會計、台灣統編電子發票差異與報帳邊界 | [台灣買 ChatGPT 填統編、5% 營業稅與公司報帳指南](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-invoice-tax-id-company-reimbursement) |
+| **台灣 20% 扣繳稅與 eGUI（12 月新增）** | 境外電商 20% 扣繳稅迷思、填統編免 5% 營業稅、eGUI 雲端發票歸戶與 App Store 排解 | [2026 台灣公司買 ChatGPT／Gemini 報帳全攻略：20% 扣繳稅迷思與 eGUI 歸戶](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-gemini-20-percent-withholding-egui-tax-guide) |
 | **港澳公司與大灣區團隊** | 團隊批量配 Plus／5x／20x、防拼車外洩機密、兩地核數單據與內地開票 | [香港及澳門公司採購 ChatGPT Plus／Pro（5x／20x）指南](https://payforgpt.com/zh-hant/region/hong-kong-macau-company-chatgpt-procurement-guide) |
-| **Hong Kong English Guides** | Expats, international students & English-speaking developers in HK | [How to Pay for ChatGPT Plus & Pro in HK (EN)](https://payforgpt.com/en/hong-kong-chatgpt-plus-payment) · [HK Gemini Pro, Ultra & Claude Guide (EN)](https://payforgpt.com/en/hong-kong-gemini-pro-claude-guide) |
+| **Hong Kong English Guides** | Expats, international students & English-speaking developers in HK | [How to Pay for ChatGPT Plus & Pro in HK (EN)](https://payforgpt.com/en/hong-kong-chatgpt-plus-payment) · [HK Gemini Pro, Ultra & Claude Guide (EN)](https://payforgpt.com/en/hong-kong-gemini-pro-claude-guide) · [GPT-6.2, Gemini 4 Neon & Codex CLI in HK (EN, Dec 2026)](https://payforgpt.com/en/hong-kong-gpt-6-2-gemini-4-neon-codex-guide) · [Fixing Google AI Ultra HKD "Antigravity Starter Quota" Trap (EN, Dec 2026)](https://payforgpt.com/en/hong-kong-google-ai-ultra-hkd-antigravity-quota-fix) |
 
 ---
 
