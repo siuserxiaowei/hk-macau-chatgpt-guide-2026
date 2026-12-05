@@ -7,7 +7,7 @@
 <p>覆蓋 HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查 · LIHKG 連登與 PTT／Dcard 實測對比 · FPS／PayMe／AlipayHK／MPay／台灣 5% 營業稅邊界 · Gemini Pro &amp; Google AI Ultra（5x／20x）· 港澳核數憑證與大灣區內地 6% 增值稅專票對接</p>
 
 <p>
-  <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--02-10b981?style=flat-square" alt="Updated 2026-12-02"></a>
+  <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--05-10b981?style=flat-square" alt="Updated 2026-12-05"></a>
   <img src="https://img.shields.io/badge/Region-HK%20%7C%20MO%20%7C%20TW%20%7C%20EN-047857?style=flat-square" alt="Regions HK MO TW EN">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2563eb?style=flat-square" alt="License MIT"></a>
   <a href="https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026/commits/main"><img src="https://img.shields.io/github/last-commit/siuserxiaowei/hk-macau-chatgpt-guide-2026?style=flat-square&color=0f766e" alt="Last Commit"></a>
@@ -78,6 +78,13 @@
 | **港澳 Gemini 4 Neon／Antigravity（12 月新增）** | 香港・澳門 Gemini 4 Neon、Google AI Ultra 與 Antigravity 地區限制排解及訂閱實測 | [2026 香港・澳門 Gemini 4 Neon、Google AI Ultra 與 Antigravity 地區限制排解及訂閱實測指南](https://payforgpt.com/zh-hant/region/hong-kong-macau-gemini-4-neon-antigravity-region-guide) |
 | **香港 Ultra 港幣額度陷阱（12 月新增）** | 香港訂閱 Google AI Ultra 港幣扣款為何 Antigravity 只有 Starter 額度？pay.google.com 地區排查 | [香港訂閱 Google AI Ultra 港幣扣款 Antigravity Starter 額度排查與實測](https://payforgpt.com/zh-hant/region/hong-kong-google-ai-ultra-hkd-antigravity-quota-guide) |
 | **香港 Claude Code** | Anthropic 地區封鎖、香港卡拒付原因與香港開發者務實替代路徑 | [香港 Claude Code 怎麼付費？2026 訂閱限制、卡被拒排查與替代方案](https://payforgpt.com/zh-hant/region/hong-kong-claude-code-payment-solutions) |
+| **香港 Codex 實戰（12 月新增）** | Codex 邊個方案包、港幣收費、登入與 CLI 終端設定一次講清 | [Codex 香港點用？2026 邊個方案包 Codex、收費、登入同 CLI 設定一次講清](https://payforgpt.com/zh-hant/region/hong-kong-codex-guide) |
+| **香港 Claude Max／Ultra（12 月新增）** | 2026-11-12 新地區政策後現況、Max／Ultra 港幣價錢與合規替代 | [Claude Code、Claude Max 香港用唔用到？新地區政策現況與港幣方案](https://payforgpt.com/zh-hant/region/hong-kong-claude-max-ultra-guide) |
+| **台灣 Claude Max／Ultra（12 月新增）** | Max 20x 改名 Ultra 後點揀、新台幣月費、5% 營業稅與刷卡失敗排查 | [Claude Max 台灣價格 2026：Ultra 選型、新台幣月費、5% 營業稅與排查](https://payforgpt.com/zh-hant/region/taiwan-claude-max-ultra-guide) |
+| **香港公司 ChatGPT Business（12 月新增）** | 香港公司開唔開到 Business、席位價錢、公司卡被拒同替代採購方法 | [香港公司用 ChatGPT Business 2026：席位價錢、公司卡被拒與替代採購](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-business-guide) |
+| **台灣公司 ChatGPT Business（12 月新增）** | 標準與高級席位價格、最少幾人、統編報帳與 Plus 點揀 | [ChatGPT Business 台灣 2026：席位價格、最少人數、統編報帳與 Plus 比較](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-business-guide) |
+| **港澳台取消訂閱與退款（12 月新增）** | 網頁、iPhone、Android 取消 ChatGPT／Claude 訂閱步驟與失效時間 | [ChatGPT／Claude 取消訂閱與退款教學（港澳台 2026）](https://payforgpt.com/zh-hant/region/hong-kong-taiwan-cancel-chatgpt-claude-subscription) |
+| **港澳台學生優惠實測（12 月新增）** | 台灣、香港學生能唔能領優惠、官方免費活動截止後的省錢策略 | [ChatGPT Plus 學生優惠 2026：台灣與香港學生現況與省錢方案](https://payforgpt.com/zh-hant/region/hong-kong-taiwan-chatgpt-plus-student-discount) |
 | **香港八大高校與中小企報銷（12 月新增）** | HKU／CUHK／HKUST／PolyU／CityU 科研經費與港澳中小企 AI 採購核數憑證及報銷實務 | [香港八大高校與港澳中小企 AI 訂閱採購、核數憑證與報銷實務指南（2026）](https://payforgpt.com/zh-hant/region/hong-kong-universities-sme-ai-procurement-audit-receipt-guide) |
 | **澳門用戶（MPay／澳門卡）** | 澳門中銀／大豐／工銀澳門卡拒付、MPay 能否付官網與 MOP 參考換算 | [澳門 ChatGPT Plus／Pro 信用卡拒付與 MPay（澳門通）實測指南](https://payforgpt.com/zh-hant/region/macau-chatgpt-mpay-card-declined-guide) |
 | **台灣刷卡失敗（PTT／Dcard）** | 玉山／國泰世華／中信／台新／LINE Bank 刷不過排查與替代方案 | [PTT／Dcard 台灣信用卡刷不過 ChatGPT Plus 排查與 2026 解法](https://payforgpt.com/zh-hant/region/taiwan-credit-card-chatgpt-declined-ptt-dcard) |
@@ -99,6 +106,8 @@
    - 貼上瀏覽器 `proofofwork.difficulty` 即時解讀 5 檔校驗強度，並附 5 道能力探針題。
 3. **開源 Chrome 輕量擴充功能（純本地零上傳）**：[siuserxiaowei/payforgpt-env-pow-checker](https://github.com/siuserxiaowei/payforgpt-env-pow-checker)
    - 不申請 Tabs / Cookies / History 權限，絕不讀取密碼或 Session。
+4. **2026-12 新增免登入瀏覽器工具**：
+   - [境外 AI 訂閱付款失敗排查與多幣種預算](https://payforgpt.com/tools/payment-decline-check) · [AI 訂閱 KYC 與封號風險自查](https://payforgpt.com/tools/kyc-ban-risk-check) · [Codex／Antigravity 額度重置倒計時](https://payforgpt.com/tools/quota-reset-tracker) · [ChatGPT Session JSON 本機檢查](https://payforgpt.com/tools/session-inspector)
 
 > 邊界提示：自檢工具僅作瀏覽器與網絡線索參考，不代表 OpenAI 或 Google 官方風控結論。
 
@@ -151,6 +160,17 @@
 ---
 
 ## 七、更多港澳台與大灣區延伸閱讀索引
+
+### 2026-12 最新模型對比與實測指南（2026-12-05 新增）
+
+- [GPT-6.2 Astra/Sol 與 Claude Fable 5.2/Opus 5.5 怎麼選？寫代碼與防封對比](https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-claude-fable-5-2-opus-5-5-guide-2026)
+- [GPT-6.2 Astra/Sol 與 Gemini 4 Neon/Carbon 怎麼選？榜單實測與訂閱決策指南](https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-gemini-4-neon-carbon-guide-2026)
+- [GPT-6.2 Astra 與 DeepSeek V4.1 Flash 怎麼選？免費版夠用嗎與高頻工作對比](https://payforgpt.com/blog/gpt-6-2-astra-vs-deepseek-v4-1-flash-free-enough-2026)
+- [Codex CLI 0.174 升級了什麼？終端直連 Cloud、/status 查額度與雙欄工作台指南](https://payforgpt.com/blog/codex-cli-0-174-cloud-chat-status-quota-guide-2026)
+- [Antigravity 12 月風控新規、Argon 下架與低額度預警指南](https://payforgpt.com/blog/antigravity-december-2026-terms-argon-removed-quota-guide)
+- [海外 AI 封號潮與 Persona KYC 怎麼應對？虛擬卡與訂閱遷移對比指南](https://payforgpt.com/blog/ai-kyc-ban-virtual-card-migration-2026)
+
+### 更多歷史專題與大灣區索引
 
 - [香港可以用 ChatGPT 嗎？（2026 最新可用性與 GPT-6.2／Codex 說明）](https://payforgpt.com/zh-hant/region/can-hong-kong-use-chatgpt)
 - [香港信用卡訂閱 ChatGPT Plus 失敗原因與 4 種可行方案](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-plus-payment)
