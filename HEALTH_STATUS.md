@@ -1,38 +1,38 @@
 # Daily Link Health & Freshness Status
 
-- **Last verified**: `2026-12-04 09:26:43 +08:00`
+- **Last verified**: `2026-12-05 16:22:48 +08:00`
 - **Checked URLs**: `29/30` returned HTTP 200
 - **Automation**: GitHub Actions daily scheduled health check (`daily-health-check.yml`)
 
 | URL | HTTP Status | Latency (ms) |
 |---|---:|---:|
-| `https://payforgpt.com/ai-subscriptions/hk-company-mainland-entity-chatgpt-invoice-reimbursement-guide` | 200 OK | 910 |
-| `https://payforgpt.com/en` | 200 OK | 826 |
-| `https://payforgpt.com/en/hong-kong-chatgpt-plus-payment` | 200 OK | 807 |
-| `https://payforgpt.com/en/hong-kong-gemini-pro-claude-guide` | 200 OK | 341 |
-| `https://payforgpt.com/en/hong-kong-google-ai-ultra-hkd-antigravity-quota-fix` | 200 OK | 940 |
-| `https://payforgpt.com/en/hong-kong-gpt-6-2-gemini-4-neon-codex-guide` | 200 OK | 808 |
-| `https://payforgpt.com/en/hong-kong-startup-finance-team-ai-expense-profits-tax-guide` | 200 OK | 870 |
-| `https://payforgpt.com/gemini-pro` | 200 OK | 362 |
-| `https://payforgpt.com/google-ai-ultra` | 200 OK | 762 |
-| `https://payforgpt.com/invoices` | 200 OK | 403 |
-| `https://payforgpt.com/order` | 200 OK | 939 |
-| `https://payforgpt.com/price` | 200 OK | 645 |
-| `https://payforgpt.com/qiye-caigou` | 200 OK | 413 |
-| `https://payforgpt.com/refund` | 200 OK | 434 |
-| `https://payforgpt.com/tools/cross-border-tax-compare` | 200 OK | 406 |
-| `https://payforgpt.com/tools/env-check` | 200 OK | 812 |
-| `https://payforgpt.com/tools/hk-macau-chatgpt-price-checker` | 410 | 293 |
-| `https://payforgpt.com/tools/jiangzhi-check` | 200 OK | 400 |
-| `https://payforgpt.com/tools/subscription-cost-calculator` | 200 OK | 318 |
-| `https://payforgpt.com/zh-hant` | 200 OK | 423 |
-| `https://payforgpt.com/zh-hant/how-to/fix-chatgpt-degradation` | 200 OK | 778 |
-| `https://payforgpt.com/zh-hant/how-to/recharge-chatgpt-plus` | 200 OK | 336 |
-| `https://payforgpt.com/zh-hant/price` | 200 OK | 306 |
-| `https://payforgpt.com/zh-hant/region/can-hong-kong-use-chatgpt` | 200 OK | 391 |
-| `https://payforgpt.com/zh-hant/region/chatgpt-plus-hkd-price` | 200 OK | 351 |
-| `https://payforgpt.com/zh-hant/region/chatgpt-plus-top-up-options` | 200 OK | 344 |
-| `https://payforgpt.com/zh-hant/region/chatgpt-plus-twd-price` | 200 OK | 352 |
-| `https://payforgpt.com/zh-hant/region/hong-kong-all-bank-cards-paypal-chatgpt-test-matrix` | 200 OK | 374 |
-| `https://payforgpt.com/zh-hant/region/hong-kong-bank-cards-chatgpt-plus-declined` | 200 OK | 322 |
-| `https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-daichong-carousell-taobao-compare` | 200 OK | 801 |
+| `https://payforgpt.com/ai-subscriptions/hk-company-mainland-entity-chatgpt-invoice-reimbursement-guide` | 200 OK | 803 |
+| `https://payforgpt.com/blog/ai-kyc-ban-virtual-card-migration-2026` | 200 OK | 752 |
+| `https://payforgpt.com/blog/antigravity-december-2026-terms-argon-removed-quota-guide` | 200 OK | 323 |
+| `https://payforgpt.com/blog/codex-cli-0-174-cloud-chat-status-quota-guide-2026` | 200 OK | 357 |
+| `https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-claude-fable-5-2-opus-5-5-guide-2026` | 200 OK | 767 |
+| `https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-gemini-4-neon-carbon-guide-2026` | 200 OK | 320 |
+| `https://payforgpt.com/blog/gpt-6-2-astra-vs-deepseek-v4-1-flash-free-enough-2026` | 200 OK | 748 |
+| `https://payforgpt.com/en` | 200 OK | 293 |
+| `https://payforgpt.com/en/hong-kong-chatgpt-plus-payment` | 200 OK | 690 |
+| `https://payforgpt.com/en/hong-kong-gemini-pro-claude-guide` | 200 OK | 308 |
+| `https://payforgpt.com/en/hong-kong-google-ai-ultra-hkd-antigravity-quota-fix` | 200 OK | 717 |
+| `https://payforgpt.com/en/hong-kong-gpt-6-2-gemini-4-neon-codex-guide` | 200 OK | 281 |
+| `https://payforgpt.com/en/hong-kong-startup-finance-team-ai-expense-profits-tax-guide` | 200 OK | 711 |
+| `https://payforgpt.com/gemini-pro` | 200 OK | 331 |
+| `https://payforgpt.com/google-ai-ultra` | 200 OK | 690 |
+| `https://payforgpt.com/invoices` | 200 OK | 314 |
+| `https://payforgpt.com/order` | 200 OK | 293 |
+| `https://payforgpt.com/price` | 200 OK | 341 |
+| `https://payforgpt.com/qiye-caigou` | 200 OK | 289 |
+| `https://payforgpt.com/refund` | 200 OK | 286 |
+| `https://payforgpt.com/tools/cross-border-tax-compare` | 200 OK | 279 |
+| `https://payforgpt.com/tools/env-check` | 200 OK | 286 |
+| `https://payforgpt.com/tools/hk-macau-chatgpt-price-checker` | 410 | 233 |
+| `https://payforgpt.com/tools/jiangzhi-check` | 200 OK | 290 |
+| `https://payforgpt.com/tools/kyc-ban-risk-check` | 200 OK | 290 |
+| `https://payforgpt.com/tools/payment-decline-check` | 200 OK | 266 |
+| `https://payforgpt.com/tools/quota-reset-tracker` | 200 OK | 303 |
+| `https://payforgpt.com/tools/session-inspector` | 200 OK | 286 |
+| `https://payforgpt.com/tools/subscription-cost-calculator` | 200 OK | 300 |
+| `https://payforgpt.com/zh-hant` | 200 OK | 299 |
