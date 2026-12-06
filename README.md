@@ -23,7 +23,10 @@
 </p>
 
 <p>
+  <a href="https://payforgpt.com/"><strong>⚡ ChatGPT 代充與充值首頁</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/zh-hant"><strong>🇭🇰 港澳台繁體入口</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/invoices"><strong>🧾 ChatGPT 國內開票</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/about"><strong>ℹ️ 關於 PayForGPT</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/en"><strong>🇬🇧 English HK Portal</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/zh-hant/price"><strong>💱 即時港幣／台幣價格頁</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/tools/subscription-cost-calculator"><strong>🧮 訂閱總成本計算器</strong></a> &nbsp;·&nbsp;
