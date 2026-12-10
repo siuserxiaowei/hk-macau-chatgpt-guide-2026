@@ -2,7 +2,7 @@
 
 <h1>2026 大湾区跨境团队（深圳／广州 ↔ 香港／澳门）ChatGPT &amp; Gemini 统一采购与开票指南</h1>
 
-<p><strong>专为深港、广澳两地研发中心、跨境出海团队与港企内地分公司整理：统一采购 ChatGPT Plus / Pro（5x / 20x）与 Gemini Pro / Ultra、规避拼车泄密、合规开具中国内地数电普票／6% 增值税专票</strong></p>
+<p><strong>专为深港、广澳两地研发中心、跨境出海团队与港企内地分公司整理：统一采购 ChatGPT Plus / Pro（5x / 20x）与 Gemini Pro / Ultra、规避拼车泄密、合规开具中国内地数电普票／3% 增值税专票</strong></p>
 
 <p>
   <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--02-10b981?style=flat-square" alt="Updated 2026-12-02"></a>
@@ -22,7 +22,7 @@
   <a href="https://payforgpt.com/zh-hant"><strong>🇭🇰 港澳台繁体入口</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/qiye-caigou"><strong>🏢 企业对公采购专区</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/price"><strong>💱 实时价格页</strong></a> &nbsp;·&nbsp;
-  <a href="https://payforgpt.com/tools/cross-border-tax-compare"><strong>📊 跨境无票 vs 6% 专票试算</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/tools/cross-border-tax-compare"><strong>📊 跨境无票 vs 3% 专票试算</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/tools/subscription-cost-calculator"><strong>🧮 订阅成本计算器</strong></a>
 </p>
 
@@ -48,9 +48,9 @@
 
 | 企业主体形态 | 推荐采购主体 | 票据与财务闭环方式 | 适用入口 |
 |---|---|---|---|
-| **香港／澳门母公司 + 深圳／广州内地研发分公司** | **优先由内地分公司对公采购** | 开具正规**中国内地数电发票**：1–4 套按实价 0 加点当天开普票；**ChatGPT 20x 满 5 套起 ¥1,520/套含中国内地 6% 增值税专票** + 当天盖章合同，可直接进项抵扣与合规入账 | [港企与内地分公司开票报销全指南](https://payforgpt.com/ai-subscriptions/hk-company-mainland-entity-chatgpt-invoice-reimbursement-guide) · [企业对公试算器](https://payforgpt.com/qiye-caigou#procurement-calculator) |
+| **香港／澳门母公司 + 深圳／广州内地研发分公司** | **优先由内地分公司对公采购** | 开具正规**中国内地数电发票**：1–4 套按实价 0 加点当天开普票；**ChatGPT 20x 满 5 套起 ¥1,520/套含中国内地 3% 增值税专票** + 当天盖章合同，可直接进项抵扣与合规入账 | [港企与内地分公司开票报销全指南](https://payforgpt.com/ai-subscriptions/hk-company-mainland-entity-chatgpt-invoice-reimbursement-guide) · [企业对公试算器](https://payforgpt.com/qiye-caigou#procurement-calculator) |
 | **纯香港／澳门有限公司（无内地主体）** | 港／澳公司主体验收 | 中国内地增值税发票不等同香港本地税单；保留站内 `/order` 商业收据明细、银行付款水单及内部审批验收单，交当地执业会计师确认利得税入账 | [港澳公司采购指南（繁体）](https://payforgpt.com/zh-hant/region/hong-kong-macau-company-chatgpt-procurement-guide) · [HK Startup Profits Tax Guide (EN)](https://payforgpt.com/en/hong-kong-startup-finance-team-ai-expense-profits-tax-guide) |
-| **涉及台湾分公司／合作伙伴** | 按属地税法分流 | **明确边界**：中国内地电子增值税发票**不是台湾统一发票（統一發票）**；台湾主体直接刷卡涉及 5% 境外电商营业税与 20% 扣缴税排查，详见下方流程图 | [台湾统编与 20% 扣缴税指南](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-gemini-20-percent-withholding-egui-tax-guide) |
+| **涉及台湾分公司／合作伙伴** | 按属地税法分流 | **明确边界**：中国内地电子增值税发票**不是台湾统一发票（統一發票）**；台湾主体直接刷卡涉及 5% 境外电商营业税与 20% 扣缴税排查，详见下方流程图 | [台湾统编与 20% 扣缴税指南](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-invoice-tax-id-company-reimbursement) |
 
 ![2026 台灣訂閱 ChatGPT Plus 真實成本拆解與公司報帳流程圖](assets/06-hmt-taiwan-tax-math-reimburse-flow.png)
 
@@ -62,8 +62,8 @@
 
 - **ChatGPT Plus / 5x / 20x（一人一独立本人账号）**：
   - 绝不索取原账号登录密码、企业邮箱密码或手机验证码；如需提交一次性临时 `Session JSON`，系统不入库保存，开通完成后即可在 ChatGPT「设置 → 安全」一键登出所有设备。
-  - **已核验企业批量政策**：**ChatGPT 20x 满 5 套起 ¥1,520/套含中国内地 6% 增值税专票**，支持当天盖章对公合同与公对公打款（1–4 套按实价 0 加点当天开普票）。
-  - 票样与对公流程：[https://payforgpt.com/invoices](https://payforgpt.com/invoices) · [跨境无票 vs 6% 专票真实税负对比计算器](https://payforgpt.com/tools/cross-border-tax-compare)。
+  - **已核验企业批量政策**：**ChatGPT 20x 满 5 套起 ¥1,520/套含中国内地 3% 增值税专票**，支持当天盖章对公合同与公对公打款（1–4 套按实价 0 加点当天开普票）。
+  - 票样与对公流程：[https://payforgpt.com/invoices](https://payforgpt.com/invoices) · [跨境无票 vs 3% 专票真实税负对比计算器](https://payforgpt.com/tools/cross-border-tax-compare)。
 - **Gemini Pro & Google AI Ultra（5x / 20x）**：
   - 支持原号／独立成品号方案，详情见 [Gemini Pro 专页](https://payforgpt.com/gemini-pro) 与 [Google AI Ultra 专页](https://payforgpt.com/google-ai-ultra)。
   - 港澳研发团队若使用 Google AI Ultra + Antigravity，建议同步核对 [港币扣款 Antigravity Starter 额度排查指南](https://payforgpt.com/zh-hant/region/hong-kong-google-ai-ultra-hkd-antigravity-quota-guide)。
@@ -86,5 +86,5 @@
 ## 五、大湾区企业财务与开票关联开源项目
 
 - **ChatGPT 企业报销 OA 附言、会计分录、三方比价模板 + Python 税负试算脚本**：[siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)（[网页版](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/)）
-- **中国内地企业对公采购与 6% 增值税专票全量指南**：[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)（[网页版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/)）
+- **中国内地企业对公采购与 3% 增值税专票全量指南**：[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)（[网页版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/)）
 - **核心链接每周巡检记录**：[HEALTH.md](HEALTH.md)
