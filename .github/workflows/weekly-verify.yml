@@ -27,7 +27,7 @@ jobs:
             "https://payforgpt.com/en|Hong Kong English Portal"
             "https://payforgpt.com/zh-hant/price|即時港幣／台幣價格頁"
             "https://payforgpt.com/tools/subscription-cost-calculator|訂閱總成本與渠道損耗計算器"
-            "https://payforgpt.com/tools/cross-border-tax-compare|跨境無票 vs 6% 專票稅負計算器"
+            "https://payforgpt.com/tools/cross-border-tax-compare|跨境無票 vs 3% 專票稅負計算器"
             "https://payforgpt.com/tools/env-check?lang=zh-hant|6 維網絡與環境純本地自檢"
             "https://payforgpt.com/tools/jiangzhi-check?lang=zh-hant|ChatGPT 降智與 PoW 難度檢測"
             "https://payforgpt.com/gemini-pro|Gemini Pro 專頁"

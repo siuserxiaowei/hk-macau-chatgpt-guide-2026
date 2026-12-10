@@ -4,7 +4,7 @@
 
 <p><strong>香港 · 澳門 · 台灣個人用戶、開發者、Startup 與大灣區跨境團隊的開源核對指南</strong></p>
 
-<p>覆蓋 HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查 · LIHKG 連登與 PTT／Dcard 實測對比 · FPS／PayMe／AlipayHK／MPay／台灣 5% 營業稅邊界 · Gemini Pro &amp; Google AI Ultra（5x／20x）· 港澳核數憑證與大灣區內地 6% 增值稅專票對接</p>
+<p>覆蓋 HSBC／中銀／恒生／ZA Bank／Mox／澳門中銀／台灣五大銀行拒付排查 · LIHKG 連登與 PTT／Dcard 實測對比 · FPS／PayMe／AlipayHK／MPay／台灣 5% 營業稅邊界 · Gemini Pro &amp; Google AI Ultra（5x／20x）· 港澳核數憑證與大灣區內地 3% 增值稅專票對接</p>
 
 <p>
   <a href="HEALTH.md"><img src="https://img.shields.io/badge/Updated-2026--12--05-10b981?style=flat-square" alt="Updated 2026-12-05"></a>
@@ -30,7 +30,7 @@
   <a href="https://payforgpt.com/en"><strong>🇬🇧 English HK Portal</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/zh-hant/price"><strong>💱 即時港幣／台幣價格頁</strong></a> &nbsp;·&nbsp;
   <a href="https://payforgpt.com/tools/subscription-cost-calculator"><strong>🧮 訂閱總成本計算器</strong></a> &nbsp;·&nbsp;
-  <a href="https://payforgpt.com/tools/cross-border-tax-compare"><strong>📊 跨境無票 vs 6% 專票試算</strong></a> &nbsp;·&nbsp;
+  <a href="https://payforgpt.com/tools/cross-border-tax-compare"><strong>📊 跨境無票 vs 3% 專票試算</strong></a> &nbsp;·&nbsp;
   <a href="https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/"><strong>📖 GitHub Pages 閱讀版</strong></a>
 </p>
 
@@ -72,15 +72,15 @@
 
 | 地區 / 身份 | 最核心痛點 | 2026 最新專題直達 |
 |---|---|---|
-| **香港信用卡被拒** | HSBC／中銀香港／恒生／渣打／ZA Bank／Mox 刷 OpenAI 唔得 | [香港信用卡唔得（HSBC／中銀／恒生／ZA Bank／Mox）實測排查](https://payforgpt.com/zh-hant/region/hong-kong-bank-cards-chatgpt-plus-declined) |
-| **香港全銀行卡＋PayPal 實測（12 月新增）** | 恒生／渣打 Smart Card／Citi HK／WeLab／Livi／Ant Bank／Tap & Go／PayPal HK 拒付對照 | [2026 香港全銀行卡與 PayPal HK 訂 ChatGPT Plus & Gemini 實測對照表](https://payforgpt.com/zh-hant/region/hong-kong-all-bank-cards-paypal-chatgpt-test-matrix) |
+| **香港信用卡被拒** | HSBC／中銀香港／恒生／渣打／ZA Bank／Mox 刷 OpenAI 唔得 | [香港信用卡唔得（HSBC／中銀／恒生／ZA Bank／Mox）實測排查](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-plus-payment) |
+| **香港全銀行卡＋PayPal 實測（12 月新增）** | 恒生／渣打 Smart Card／Citi HK／WeLab／Livi／Ant Bank／Tap & Go／PayPal HK 拒付對照 | [2026 香港全銀行卡與 PayPal HK 訂 ChatGPT Plus & Gemini 實測對照表](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-plus-payment) |
 | **香港方案比較（LIHKG）** | 連登熱議美區 Apple Gift Card、海外卡、API／Poe 與單次開通邊種穩 | [LIHKG 連登熱議：2026 香港訂閱 ChatGPT Plus／Pro 4 種方案實測](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-plus-lihkg-comparison) |
 | **香港代充防伏** | Carousell 旋轉拍賣 vs 淘寶 vs 專業平台邊間好、如何避開拼車與黑卡 | [Carousell vs 淘寶 vs 專業平台：香港 ChatGPT 代充邊間好與防伏指南](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-daichong-carousell-taobao-compare) |
-| **香港本地錢包疑問** | 可唔可以用 FPS 轉數快、PayMe、AlipayHK、WeChat Pay HK 付款 | [香港可以用 FPS／PayMe／AlipayHK 付 ChatGPT 嗎？（支付邊界與港幣實算）](https://payforgpt.com/zh-hant/region/hong-kong-fps-payme-alipayhk-chatgpt-payment) |
+| **香港本地錢包疑問** | 可唔可以用 FPS 轉數快、PayMe、AlipayHK、WeChat Pay HK 付款 | [香港可以用 FPS／PayMe／AlipayHK 付 ChatGPT 嗎？（支付邊界與港幣實算）](https://payforgpt.com/zh-hant/region/hong-kong-chatgpt-plus-payment) |
 | **香港 Gemini Pro／Ultra** | Google AI 地區限制、Gemini Pro 月卡與 Ultra 5x／20x 原號／成品號方案 | [香港 Gemini Pro 與 Google AI Ultra（5x／20x）地區限制與 2026 訂閱方案](https://payforgpt.com/zh-hant/region/hong-kong-gemini-pro-ultra-subscription-guide) |
 | **港澳 Gemini 4 Neon／Antigravity（12 月新增）** | 香港・澳門 Gemini 4 Neon、Google AI Ultra 與 Antigravity 地區限制排解及訂閱實測 | [2026 香港・澳門 Gemini 4 Neon、Google AI Ultra 與 Antigravity 地區限制排解及訂閱實測指南](https://payforgpt.com/zh-hant/region/hong-kong-macau-gemini-4-neon-antigravity-region-guide) |
 | **香港 Ultra 港幣額度陷阱（12 月新增）** | 香港訂閱 Google AI Ultra 港幣扣款為何 Antigravity 只有 Starter 額度？pay.google.com 地區排查 | [香港訂閱 Google AI Ultra 港幣扣款 Antigravity Starter 額度排查與實測](https://payforgpt.com/zh-hant/region/hong-kong-google-ai-ultra-hkd-antigravity-quota-guide) |
-| **香港 Claude Code** | Anthropic 地區封鎖、香港卡拒付原因與香港開發者務實替代路徑 | [香港 Claude Code 怎麼付費？2026 訂閱限制、卡被拒排查與替代方案](https://payforgpt.com/zh-hant/region/hong-kong-claude-code-payment-solutions) |
+| **香港 Claude Code** | Anthropic 地區封鎖、香港卡拒付原因與香港開發者務實替代路徑 | [香港 Claude Code 怎麼付費？2026 訂閱限制、卡被拒排查與替代方案](https://payforgpt.com/zh-hant/region/hong-kong-claude-max-ultra-guide) |
 | **香港 Codex 實戰（12 月新增）** | Codex 邊個方案包、港幣收費、登入與 CLI 終端設定一次講清 | [Codex 香港點用？2026 邊個方案包 Codex、收費、登入同 CLI 設定一次講清](https://payforgpt.com/zh-hant/region/hong-kong-codex-guide) |
 | **香港 Claude Max／Ultra（12 月新增）** | 2026-11-12 新地區政策後現況、Max／Ultra 港幣價錢與合規替代 | [Claude Code、Claude Max 香港用唔用到？新地區政策現況與港幣方案](https://payforgpt.com/zh-hant/region/hong-kong-claude-max-ultra-guide) |
 | **台灣 Claude Max／Ultra（12 月新增）** | Max 20x 改名 Ultra 後點揀、新台幣月費、5% 營業稅與刷卡失敗排查 | [Claude Max 台灣價格 2026：Ultra 選型、新台幣月費、5% 營業稅與排查](https://payforgpt.com/zh-hant/region/taiwan-claude-max-ultra-guide) |
@@ -91,9 +91,9 @@
 | **香港八大高校與中小企報銷（12 月新增）** | HKU／CUHK／HKUST／PolyU／CityU 科研經費與港澳中小企 AI 採購核數憑證及報銷實務 | [香港八大高校與港澳中小企 AI 訂閱採購、核數憑證與報銷實務指南（2026）](https://payforgpt.com/zh-hant/region/hong-kong-universities-sme-ai-procurement-audit-receipt-guide) |
 | **澳門用戶（MPay／澳門卡）** | 澳門中銀／大豐／工銀澳門卡拒付、MPay 能否付官網與 MOP 參考換算 | [澳門 ChatGPT Plus／Pro 信用卡拒付與 MPay（澳門通）實測指南](https://payforgpt.com/zh-hant/region/macau-chatgpt-mpay-card-declined-guide) |
 | **台灣刷卡失敗（PTT／Dcard）** | 玉山／國泰世華／中信／台新／LINE Bank 刷不過排查與替代方案 | [PTT／Dcard 台灣信用卡刷不過 ChatGPT Plus 排查與 2026 解法](https://payforgpt.com/zh-hant/region/taiwan-credit-card-chatgpt-declined-ptt-dcard) |
-| **台灣 5% 營業稅實算** | 官網 US$20＋5% 營業稅＋1.5% 海外手續費 vs App Store vs 單次訂閱 | [台灣訂閱 ChatGPT Plus 5% 營業稅＋1.5% 海外手續費 vs 單次訂閱實算](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-5-percent-tax-foreign-fee-compare) |
+| **台灣 5% 營業稅實算** | 官網 US$20＋5% 營業稅＋1.5% 海外手續費 vs App Store vs 單次訂閱 | [台灣訂閱 ChatGPT Plus 5% 營業稅＋1.5% 海外手續費 vs 單次訂閱實算](https://payforgpt.com/zh-hant/region/chatgpt-plus-twd-price) |
 | **台灣公司統編報帳** | OpenAI 英文 Invoice 能否交會計、台灣統編電子發票差異與報帳邊界 | [台灣買 ChatGPT 填統編、5% 營業稅與公司報帳指南](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-invoice-tax-id-company-reimbursement) |
-| **台灣 20% 扣繳稅與 eGUI（12 月新增）** | 境外電商 20% 扣繳稅迷思、填統編免 5% 營業稅、eGUI 雲端發票歸戶與 App Store 排解 | [2026 台灣公司買 ChatGPT／Gemini 報帳全攻略：20% 扣繳稅迷思與 eGUI 歸戶](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-gemini-20-percent-withholding-egui-tax-guide) |
+| **台灣 20% 扣繳稅與 eGUI（12 月新增）** | 境外電商 20% 扣繳稅迷思、填統編免 5% 營業稅、eGUI 雲端發票歸戶與 App Store 排解 | [2026 台灣公司買 ChatGPT／Gemini 報帳全攻略：20% 扣繳稅迷思與 eGUI 歸戶](https://payforgpt.com/zh-hant/region/taiwan-chatgpt-invoice-tax-id-company-reimbursement) |
 | **港澳公司與大灣區團隊** | 團隊批量配 Plus／5x／20x、防拼車外洩機密、兩地核數單據與內地開票 | [香港及澳門公司採購 ChatGPT Plus／Pro（5x／20x）指南](https://payforgpt.com/zh-hant/region/hong-kong-macau-company-chatgpt-procurement-guide) |
 | **Hong Kong English Guides** | Expats, international founders & HK Limited startups | [How to Pay for ChatGPT Plus & Pro in HK (EN)](https://payforgpt.com/en/hong-kong-chatgpt-plus-payment) · [HK Gemini Pro, Ultra & Claude Guide (EN)](https://payforgpt.com/en/hong-kong-gemini-pro-claude-guide) · [GPT-6.2, Gemini 4 Neon & Codex CLI in HK (EN)](https://payforgpt.com/en/hong-kong-gpt-6-2-gemini-4-neon-codex-guide) · [Fixing Google AI Ultra HKD Antigravity Starter Trap (EN)](https://payforgpt.com/en/hong-kong-google-ai-ultra-hkd-antigravity-quota-fix) · [HK Startup AI Expense & Profits Tax Guide (EN)](https://payforgpt.com/en/hong-kong-startup-finance-team-ai-expense-profits-tax-guide) |
 
@@ -124,7 +124,7 @@
 |---|---|---|---|
 | **ChatGPT Plus 月卡** | 官方 US$20／月檔位 | 港澳台個人主力、日常寫作、研究與輕量 Codex | [繁體即時價格頁](https://payforgpt.com/zh-hant/price) · [全站價格總覽](https://payforgpt.com/price) |
 | **ChatGPT 5x 月卡（對齊 Pro 100）** | 官方 US$100／月檔位 | 產品經理、全棧工程師、高頻 Codex 與深度研究 | [港澳 Pro／Codex 實戰攻略](https://payforgpt.com/zh-hant/region/hong-kong-macau-chatgpt-pro-codex-guide) |
-| **ChatGPT 20x 月卡（對齊 Pro 200）** | 官方 US$200／月檔位 | 核心研發團隊、高強度自動化開發；**大灣區內地主體滿 5 套起 ¥1,520／套含中國內地 6% 增值稅專票** | [企業對公採購與 6% 專票試算](https://payforgpt.com/qiye-caigou#procurement-calculator) |
+| **ChatGPT 20x 月卡（對齊 Pro 200）** | 官方 US$200／月檔位 | 核心研發團隊、高強度自動化開發；**大灣區內地主體滿 5 套起 ¥1,520／套含中國內地 3% 增值稅專票** | [企業對公採購與 3% 專票試算](https://payforgpt.com/qiye-caigou#procurement-calculator) |
 | **Gemini Pro 月卡（原號／成品號）** | 官方 Google AI Pro 檔位 | Google 生態深度研究、多模態創作；**土耳其區方案：質保訂閱，非違規掉訂閱按剩餘天數按比例退款，封號不換** | [Gemini Pro 專頁](https://payforgpt.com/gemini-pro) |
 | **Google AI Ultra 5x／20x（原號／成品號）** | 官方 Google AI Ultra 檔位 | 高配多模態、Gemini 4 Neon 與 Antigravity 研發團隊；港澳用戶務必留意 `pay.google.com` 地區與港幣扣款額度陷阱 | [Google AI Ultra 專頁](https://payforgpt.com/google-ai-ultra) |
 
@@ -153,7 +153,7 @@
    - 統一以人民幣結算，支援**中國內地支付寶**與**對公／人工銀行轉賬**。
    - **暫不支援**自動直付 **FPS 轉數快、PayMe、AlipayHK、MPay（澳門通）、LINE Pay、台灣超商付款、微信在線支付**，且 **USDT 已停用**。
 4. **香港／澳門／台灣主體 vs 大灣區內地分公司發票分流**：
-   - **設有中國內地分公司／研發中心（深圳、廣州、上海等）**：由內地主體採購可開具**中國內地數電發票**（1–4 套按實價 0 加點當天開普票；**ChatGPT 20x 滿 5 套起 ¥1,520／套含中國內地 6% 增值稅專票**＋當天蓋章合同），詳見 [開票說明與樣票](https://payforgpt.com/invoices) 與 [跨境無票 vs 6% 專票稅負試算器](https://payforgpt.com/tools/cross-border-tax-compare)。
+   - **設有中國內地分公司／研發中心（深圳、廣州、上海等）**：由內地主體採購可開具**中國內地數電發票**（1–4 套按實價 0 加點當天開普票；**ChatGPT 20x 滿 5 套起 ¥1,520／套含中國內地 3% 增值稅專票**＋當天蓋章合同），詳見 [開票說明與樣票](https://payforgpt.com/invoices) 與 [跨境無票 vs 3% 專票稅負試算器](https://payforgpt.com/tools/cross-border-tax-compare)。
    - **純香港／澳門／台灣本地公司**：中國內地電子增值稅發票**並非台灣財政部統一發票**，亦不等同香港本地稅單；純港澳公司可保留站內 `/order` 商業收據／明細、銀行付款水單與驗收紀錄，並與當地執業會計師確認利得稅／報銷入帳規範。
 5. **售後與退款條款分層核對**：
    - **通用底線**：**充值失敗全額退款**；下單後請保存原下單電郵、訂單號與查單密碼，全程於 [訂單查詢頁](https://payforgpt.com/order) 留痕。
@@ -189,12 +189,19 @@
 
 ---
 
+### 2026-12 口徑更新與延伸入口
+
+> **2026-12 開票口徑更新**：內地合規企業主體開具的增值稅專用發票已統一為 **3% 小規模／小微企業增值稅專用發票**（1–4 席數電普票 0 加點當天開；5 席起或企業／高校對公支援 3% 專票、對公轉帳與蓋章合同），舊版「6% 專票」表述已停用。開票與企業採購請加專線微信 `TokenBuddy` 核對抬頭與付款方式。
+
+- 開通前核對服務邊界、臨時 Session 處理方式與售後規則：[PayForGPT 信任與安全說明](https://payforgpt.com/trust)
+- Codex 額度與 Plus / Pro 5x / Pro 20x 檔位怎麼選：[Codex 儲值與檔位說明](https://payforgpt.com/codex)
+
 ## 八、關聯開源專案（大灣區港企／內地分公司開票與工具庫）
 
 | 開源倉庫 | 核心內容 | 網頁閱讀版 |
 |---|---|---|
 | **[siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)** | ChatGPT 企業報銷 OA 附言、會計分錄、三方比價開源模板庫 + Python 稅負試算腳本 | [GitHub Pages](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
-| **[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 中國內地企業對公採購、數電發票驗真與 6% 增值稅專票全量指南 | [GitHub Pages](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
+| **[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 中國內地企業對公採購、數電發票驗真與 3% 增值稅專票全量指南 | [GitHub Pages](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
 | **[siuserxiaowei/chatgpt-env-pow-doctor](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor)** | 零依賴 Node.js / Python CLI + Agent Skill：檢測 ChatGPT / Codex / Gemini 降智 PoW、IP/ASN 風險與港澳出口節點延遲 | [GitHub 倉庫](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor) |
 | **[siuserxiaowei/payforgpt-env-pow-checker](https://github.com/siuserxiaowei/payforgpt-env-pow-checker)** | 純本地零上傳 Chrome 輕量擴充功能（6 維環境與 ChatGPT PoW 難度自檢） | [GitHub Repo](https://github.com/siuserxiaowei/payforgpt-env-pow-checker) |
 
